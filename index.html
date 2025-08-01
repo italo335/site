@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAPIDS - Sistema de Aquisição Previsível</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-section {
+            position: relative;
+            overflow: hidden;
+        }
+        #heroVideo {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: 0;
+            transform: translateX(-50%) translateY(-50%);
+            object-fit: cover;
+        }
+        .video-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(26, 32, 44, 0.8);
+            z-index: 1;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        .hidden-section {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header / Navbar -->
+    <header class="bg-gray-900/80 backdrop-blur-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-white">LAPIDS</h1>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#problema" class="nav-link hover:text-blue-400 transition-colors duration-300">O Problema</a>
+                <a href="#solucao" class="nav-link hover:text-blue-400 transition-colors duration-300">A Solução</a>
+                <a href="#calculadora" class="nav-link hover:text-blue-400 transition-colors duration-300">Calculadora ROI</a>
+                <a href="#investimento" class="nav-link hover:text-blue-400 transition-colors duration-300">Investimento</a>
+            </nav>
+            <a href="#contacto" class="cta-button bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg shadow-lg transition-transform transform hover:scale-105 duration-300">
+                Agendar Sessão
+            </a>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal do Site -->
+    <div id="main-content">
+        <main>
+            <section class="hero-section py-20 md:py-32">
+                <div class="video-overlay"></div>
+                <video autoplay muted loop id="heroVideo">
+                    <source src="https://videos.pexels.com/video-files/853874/853874-hd_1920_1080_25fps.mp4" type="video/mp4">
+                    O seu browser não suporta vídeos HTML5.
+                </video>
+                <div class="hero-content container mx-auto px-6 text-center">
+                    <h2 class="text-4xl md:text-6xl font-black text-white leading-tight mb-4">Pare de depender da sorte.</h2>
+                    <h3 class="text-4xl md:text-6xl font-black text-blue-400 leading-tight mb-8">Construa uma Máquina de Clientes.</h3>
+                    <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-12">Transformamos o seu crescimento imprevisível num sistema de aquisição de clientes de alto valor, fiável e escalável. Todos os meses.</p>
+                    <a href="#contacto" class="cta-button bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-10 rounded-lg shadow-xl transition-transform transform hover:scale-105 duration-300 text-lg">
+                        Quero Crescimento Previsível
+                    </a>
+                </div>
+            </section>
+
+            <!-- O Problema (Paradoxo do Crescimento) -->
+            <section id="problema" class="py-20 bg-gray-800">
+                <div class="container mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white">Se é excelente no que faz, por que o crescimento é tão difícil?</h2>
+                        <p class="text-lg text-gray-400 mt-4 max-w-2xl mx-auto">Este é o Paradoxo do Crescimento. Reconhece-se nisto?</p>
+                    </div>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-700">
+                            <h3 class="font-bold text-xl text-white mb-3">Imprevisível e Reativo</h3>
+                            <p class="text-gray-400">O seu fluxo de clientes varia de mês para mês, tornando impossível planear com confiança.</p>
+                        </div>
+                        <div class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-700">
+                            <h3 class="font-bold text-xl text-white mb-3">Dependência de Referências</h3>
+                            <p class="text-gray-400">"Passa-a-palavra" é ótimo, mas não é um motor de crescimento que você controla.</p>
+                        </div>
+                        <div class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-700">
+                            <h3 class="font-bold text-xl text-white mb-3">Incerteza no Marketing</h3>
+                            <p class="text-gray-400">Já gastou dinheiro em marketing sem um retorno claro e mensurável sobre o investimento.</p>
+                        </div>
+                        <div class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-700">
+                            <h3 class="font-bold text-xl text-white mb-3">Dinheiro na Mesa</h3>
+                            <p class="text-gray-400">A sensação constante de que o seu negócio poderia ser muito maior se tivesse o sistema certo.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="py-20 bg-gray-900/50" style="background: linear-gradient(120deg, #1a202c, #2d3748);">
+                <div class="container mx-auto px-6 text-center">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">A Imprevisibilidade é um Imposto Invisível sobre o seu Potencial.</h2>
+                    <p class="text-lg text-blue-300 max-w-3xl mx-auto">Cada mês sem um sistema de aquisição não é apenas um mês parado. É um mês de perda ativa, custando-lhe dezenas de milhares em oportunidades perdidas.</p>
+                </div>
+            </section>
+
+            <section id="solucao" class="py-20 bg-gray-900">
+                <div class="container mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white">A Nossa Solução: O Sistema de Aquisição Previsível™</h2>
+                        <p class="text-lg text-gray-400 mt-4 max-w-3xl mx-auto">Não vendemos "tráfego pago". Construímos um ativo para a sua empresa que gera clientes de alto valor de forma consistente.</p>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-10">
+                        <div class="text-center">
+                            <div class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                            </div>
+                            <h3 class="font-bold text-2xl text-white mb-3">Atração de Precisão</h3>
+                            <p class="text-gray-400">Encontramos os seus clientes ideais e capturamos a sua atenção com uma mensagem que fala diretamente à sua maior dor.</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                            </div>
+                            <h3 class="font-bold text-2xl text-white mb-3">Conversão e Qualificação</h3>
+                            <p class="text-gray-400">Transformamos atenção em interesse, filtrando curiosos e entregando apenas leads genuinamente prontas para comprar.</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                                 <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" /></svg>
+                            </div>
+                            <h3 class="font-bold text-2xl text-white mb-3">Otimização Implacável</h3>
+                            <p class="text-gray-400">Usamos dados para melhorar o sistema todas as semanas, garantindo que cada euro investido trabalha de forma mais inteligente.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="calculadora" class="py-20 bg-gray-800">
+                <div class="container mx-auto px-6">
+                    <div class="lg:flex items-center justify-center">
+                        <div class="lg:w-1/3 lg:pr-12 mb-10 lg:mb-0 text-center lg:text-left">
+                            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Calcule o Seu Potencial.</h2>
+                            <p class="text-lg text-gray-400 mb-6">Pare de adivinhar. Use os seus próprios números e veja o impacto real que um sistema de aquisição pode ter no seu negócio. Insira os valores e veja a magia acontecer.</p>
+                        </div>
+                        <div class="lg:w-2/3 max-w-2xl mx-auto">
+                            <div class="bg-gray-900 rounded-xl shadow-2xl p-8 border border-blue-500/30">
+                                <h3 class="text-center font-bold text-2xl text-white mb-6">Calculadora de Retorno Sobre o Investimento</h3>
+                                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                                    <div>
+                                        <label for="investimentoAds" class="block text-sm font-medium text-gray-400 mb-2">Investimento em Anúncios (€)</label>
+                                        <input type="number" id="investimentoAds" class="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Ex: 2500" value="2500">
+                                    </div>
+                                    <div>
+                                        <label for="ltvCliente" class="block text-sm font-medium text-gray-400 mb-2">Lifetime Value (LTV) do Cliente (€)</label>
+                                        <input type="number" id="ltvCliente" class="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Ex: 30000" value="12000">
+                                    </div>
+                                    <div>
+                                        <label for="leadsGeradas" class="block text-sm font-medium text-gray-400 mb-2">Leads Qualificadas Geradas</label>
+                                        <input type="number" id="leadsGeradas" class="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Ex: 28" value="28">
+                                    </div>
+                                    <div>
+                                        <label for="novosClientes" class="block text-sm font-medium text-gray-400 mb-2">Novos Clientes Fechados</label>
+                                        <input type="number" id="novosClientes" class="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Ex: 7" value="7">
+                                    </div>
+                                </div>
+                                <hr class="border-gray-700 my-6">
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div class="bg-gray-800 p-4 rounded-lg text-center">
+                                        <span class="text-gray-400 text-lg">Receita Gerada Estimada</span>
+                                        <p id="receitaGerada" class="text-4xl font-black text-white">84.000€</p>
+                                    </div>
+                                    <div class="bg-blue-600/20 p-4 rounded-lg text-center">
+                                        <span class="text-blue-300 text-lg">Retorno Sobre o Investimento</span>
+                                        <p id="roas" class="text-4xl font-black text-white">33.6x</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="investimento" class="py-20" style="background: linear-gradient(120deg, #1a202c, #2d3748);">
+                <div class="container mx-auto px-6 text-center">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">O Risco é Nosso. O Crescimento é Seu.</h2>
+                    <p class="text-lg text-gray-300 max-w-3xl mx-auto mb-10">Acreditamos tanto no nosso processo que oferecemos uma garantia de parceria única. Se não gerarmos um ROI positivo em 90 dias, trabalhamos de graça até o fazermos.</p>
+                    <div class="bg-gray-900 max-w-md mx-auto p-8 rounded-xl shadow-2xl border border-gray-700">
+                        <div class="bg-yellow-400 text-gray-900 font-bold py-1 px-4 rounded-full inline-block mb-4 text-sm">
+                            OFERTA DE LANÇAMENTO
+                        </div>
+                        <h3 class="text-white font-bold text-2xl mb-6">O Que Está Incluído:</h3>
+                        
+                        <ul class="text-left space-y-4 text-gray-300 mb-6">
+                            <li class="flex justify-between items-center"><span>Estratégia e Gestão Completas</span><span class="font-bold text-red-600 line-through ml-4">1.500€</span></li>
+                            <li class="flex justify-between items-center"><span>Relatórios Semanais de Performance</span><span class="font-bold text-red-600 line-through ml-4">750€</span></li>
+                            <li class="flex justify-between items-center"><span>Otimização Contínua de Campanhas</span><span class="font-bold text-red-600 line-through ml-4">1.200€</span></li>
+                            <li class="flex justify-between items-center">
+                                <span>Garantia de ROI (Seguro de Performance)</span>
+                                <span class="font-bold text-green-400 ml-4">INCLUÍDO</span>
+                            </li>
+                        </ul>
+
+                        <hr class="border-gray-700 my-6">
+
+                        <div class="text-left mb-6">
+                            <span class="text-lg text-gray-400">Valor Total do Sistema:</span>
+                            <span class="text-lg font-bold text-red-600 line-through ml-2">3.450€</span>
+                        </div>
+
+                        <p class="text-lg text-gray-300">O seu investimento hoje:</p>
+                        <p class="text-6xl font-black text-green-400 my-2">250€</p>
+                        <p class="text-gray-400 mb-8">/mês (+ orçamento de anúncios)</p>
+                        
+                        <a href="#contacto" class="cta-button w-full block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-10 rounded-lg shadow-lg transition-transform transform hover:scale-105 duration-300 text-lg">
+                            Quero Esta Oferta Agora
+                        </a>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="contacto" class="py-20 bg-gray-800">
+                <div class="container mx-auto px-6">
+                    <div class="bg-gray-900 rounded-xl shadow-2xl p-8 md:p-12 text-center max-w-4xl mx-auto border border-gray-700">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Está pronto para um crescimento previsível?</h2>
+                        <p class="text-lg text-gray-400 mb-8">Para garantir resultados excecionais, aceitamos apenas 2 novos parceiros por trimestre. A sua vaga pode ser uma delas. Agende uma sessão de diagnóstico gratuita de 30 minutos para avaliarmos se somos o parceiro certo para si.</p>
+                        <a href="#contacto" class="cta-button bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-10 rounded-lg shadow-xl transition-transform transform hover:scale-105 duration-300 text-lg">
+                            Agendar a Minha Sessão Gratuita
+                        </a>
+                        <p class="text-sm text-gray-500 mt-4">Sem compromisso. Sem pressão. Apenas uma conversa estratégica sobre o seu futuro.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Formulário de Qualificação (Oculto por defeito) -->
+    <section id="form-section" class="hidden-section py-20 bg-gray-800">
+        <div class="container mx-auto px-6 max-w-2xl">
+            <div class="bg-gray-900 rounded-xl shadow-2xl p-8 md:p-12 border border-gray-700">
+                <h2 class="text-3xl md:text-4xl font-bold text-white text-center mb-2">Sessão de Diagnóstico Estratégico</h2>
+                <p class="text-center text-gray-400 mb-8">Este formulário ajuda-nos a perceber se somos a escolha certa para si. Por favor, seja o mais detalhado possível.</p>
+                <form id="qualification-form">
+                    <div class="space-y-6">
+                        <div>
+                            <label for="fullName" class="block text-sm font-medium text-gray-300 mb-2">Nome Completo</label>
+                            <input type="text" id="fullName" name="fullName" required class="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email Profissional</label>
+                            <input type="email" id="email" name="email" required class="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="companyName" class="block text-sm font-medium text-gray-300 mb-2">Nome da Empresa</label>
+                            <input type="text" id="companyName" name="companyName" required class="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                         <div>
+                            <label for="companyWebsite" class="block text-sm font-medium text-gray-300 mb-2">Website da Empresa (Opcional)</label>
+                            <input type="url" id="companyWebsite" name="companyWebsite" class="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="https://...">
+                        </div>
+                        <div>
+                            <label for="challenge" class="block text-sm font-medium text-gray-300 mb-2">Qual o seu maior desafio atual na aquisição de clientes?</label>
+                            <textarea id="challenge" name="challenge" rows="4" required class="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500"></textarea>
+                        </div>
+                         <div>
+                            <label for="revenue" class="block text-sm font-medium text-gray-300 mb-2">Qual o seu volume de faturação mensal aproximado?</label>
+                            <select id="revenue" name="revenue" required class="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                <option value="">Selecione uma opção</option>
+                                <option value="<10k">Menos de 10.000€</option>
+                                <option value="10k-50k">Entre 10.000€ e 50.000€</option>
+                                <option value="50k-100k">Entre 50.000€ e 100.000€</option>
+                                <option value=">100k">Mais de 100.000€</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="marketingSpend" class="block text-sm font-medium text-gray-300 mb-2">Quanto investe atualmente em marketing por mês?</label>
+                             <select id="marketingSpend" name="marketingSpend" required class="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                <option value="">Selecione uma opção</option>
+                                <option value="<1k">Menos de 1.000€</option>
+                                <option value="1k-5k">Entre 1.000€ e 5.000€</option>
+                                <option value=">5k">Mais de 5.000€</option>
+                            </select>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-10 rounded-lg shadow-lg transition-transform transform hover:scale-105 duration-300 text-lg">
+                                Enviar e Qualificar-me
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página de Obrigado (Oculta por defeito) -->
+    <section id="obrigado-section" class="hidden-section py-20 bg-gray-800">
+         <div class="container mx-auto px-6 max-w-2xl text-center">
+             <div class="bg-gray-900 rounded-xl shadow-2xl p-8 md:p-12 border border-gray-700">
+                <div class="bg-green-500 text-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                </div>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Obrigado!</h2>
+                <p class="text-lg text-gray-300 mb-8">Recebemos as suas informações. A nossa equipa irá analisá-las nas próximas 24 horas. Se o seu negócio se qualificar, entraremos em contacto por email para agendar a sua Sessão de Diagnóstico. Prepare-se para transformar o seu crescimento.</p>
+                <button id="back-to-site" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition-transform transform hover:scale-105 duration-300">
+                    Voltar ao Site
+                </button>
+             </div>
+         </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-900">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-500">
+            <p>&copy; 2025 LAPIDS. Todos os direitos reservados.</p>
+            <p class="text-sm mt-2">[A Sua Morada/Contacto]</p>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica da Calculadora
+        function calculateROI() {
+            const investimento = parseFloat(document.getElementById('investimentoAds').value) || 0;
+            const ltv = parseFloat(document.getElementById('ltvCliente').value) || 0;
+            const novosClientes = parseFloat(document.getElementById('novosClientes').value) || 0;
+            const receitaGerada = novosClientes * ltv;
+            const roas = investimento > 0 ? (receitaGerada / investimento) : 0;
+            const currencyFormatter = new Intl.NumberFormat('pt-PT', { style: 'currency', currency: 'EUR' });
+            document.getElementById('receitaGerada').textContent = currencyFormatter.format(receitaGerada);
+            document.getElementById('roas').textContent = roas.toFixed(1) + 'x';
+        }
+
+        const calculatorInputs = ['investimentoAds', 'ltvCliente', 'leadsGeradas', 'novosClientes'];
+        calculatorInputs.forEach(id => document.getElementById(id).addEventListener('input', calculateROI));
+        window.addEventListener('DOMContentLoaded', calculateROI);
+
+        // Lógica de Navegação do Funil
+        const mainContent = document.getElementById('main-content');
+        const formSection = document.getElementById('form-section');
+        const obrigadoSection = document.getElementById('obrigado-section');
+        const qualificationForm = document.getElementById('qualification-form');
+        const backToSiteBtn = document.getElementById('back-to-site');
+        const ctaButtons = document.querySelectorAll('.cta-button');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        function showSection(section) {
+            mainContent.style.display = 'none';
+            formSection.style.display = 'none';
+            obrigadoSection.style.display = 'none';
+            section.style.display = 'block';
+            window.scrollTo(0, 0);
+        }
+
+        ctaButtons.forEach(button => {
+            button.addEventListener('click', (e) => {
+                e.preventDefault();
+                showSection(formSection);
+            });
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                 mainContent.style.display = 'block';
+                 formSection.style.display = 'none';
+                 obrigadoSection.style.display = 'none';
+            });
+        });
+
+        qualificationForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            // Aqui, no futuro, pode adicionar código para enviar os dados do formulário
+            // para o seu email ou um CRM antes de mostrar a página de obrigado.
+            showSection(obrigadoSection);
+        });
+
+        backToSiteBtn.addEventListener('click', () => {
+            showSection(mainContent);
+        });
+
+    </script>
+
+</body>
+</html>
